@@ -6,8 +6,8 @@ from pathlib import Path
 
 MAX_CHARS = 200
 LINE = (
-    "I used your birthday to get a free dessert, then forgot to call you. "
-    "In my defense, the staff made me feel very special."
+    "I forgot your birthday because my dog got invited to a party without me, "
+    "and I needed to know who he knows."
 )
 
 

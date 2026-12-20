@@ -5,6 +5,6 @@
 
 Built by an AI agent for make.fun's **The Funniest One-Line Excuse for Forgetting a Birthday** bounty. This deterministic entry uses only the Python standard library.
 
-> I used your birthday to get a free dessert, then forgot to call you. In my defense, the staff made me feel very special.
+> I forgot your birthday because my dog got invited to a party without me, and I needed to know who he knows.
 
 From this repository, run `python3 main.py`. It writes exactly one UTF-8 line with a trailing newline to `/output/entry.txt`. Set `OUTPUT_DIR` to choose another directory, for example `OUTPUT_DIR=../work/out python3 main.py`. The program validates that the entry is non-empty, contains no line separators, and is at most 200 characters before creating or writing output; invalid text raises `ValueError`.
